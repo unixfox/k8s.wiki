@@ -1,3 +1,8 @@
+create another PVC like this:
+```
+kubectl get pvc -n cloud nextcloud-nextcloud -o yaml
+```
+
 values.yaml:
 ```
 sshd:
